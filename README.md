@@ -1,8 +1,8 @@
-# Hola, soy Víctor 👋
+# Hola, soy Víctor 
 
 Estudiante de 4.º del **Grado en Ingeniería Informática de Gestión y Sistemas de Información** en Tecnocampus (UPF), con un CFGS en Desarrollo de Aplicaciones Multiplataforma. Me interesan el desarrollo backend, las bases de datos, los sistemas de información, la inteligencia artificial y el análisis de datos.
 
-📍 Badalona (Barcelona) · 🔎 Buscando prácticas · 💼 [LinkedIn](https://www.linkedin.com/in/victor-martinez-vizcaino)
+Badalona (Barcelona) · Buscando prácticas · [LinkedIn](https://www.linkedin.com/in/victor-martinez-vizcaino)
 
 ## Tecnologías
 
