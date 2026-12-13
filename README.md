@@ -12,6 +12,12 @@ Estudiante de 4.º del **Grado en Ingeniería Informática de Gestión y Sistema
 - **Datos y sistemas:** PostgreSQL · Redis · Docker · Linux · Git · GitHub Actions
 - **Testing y gestión:** JUnit · Playwright · Scrum · Jira
 
+## 🏋️ En desarrollo: TFG
+
+Estoy desarrollando, como Trabajo de Fin de Grado, una **aplicación móvil para la gestión de entrenamientos personalizados mediante inteligencia artificial**. La app planifica los entrenamientos, los adapta a cómo está el usuario cada día y le hace seguimiento; la IA explica al usuario por qué se ajusta su plan.
+
+**Stack previsto:** Flutter (Dart) · Spring Boot (Java 21) · PostgreSQL · Firebase · Gemini API · GitHub Actions
+
 ## 🚀 Proyecto destacado: ProTube
 
 [**ProTube**](https://github.com/mjimenezco10/LSII_Hustrle_Hards) es una plataforma de vídeo donde los usuarios registrados ven, suben y comentan vídeos. La hicimos en equipo de 5 en la asignatura Software Lab II, con Scrum, Jira, pull requests revisadas y CI en GitHub Actions.
